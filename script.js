@@ -169,8 +169,8 @@
 
   async function mostrarConfirmacao(comSorteio, focar = true) {
     $("resumo-familia").textContent = resposta.familia.length
-      ? `Esperamos ${juntar(["você", ...resposta.familia])} no dia 16 de janeiro, às 16h.`
-      : "Esperamos você no dia 16 de janeiro, às 16h.";
+      ? `Esperamos ${juntar(["você", ...resposta.familia])} no dia 16 de janeiro, às 15h.`
+      : "Esperamos você no dia 16 de janeiro, às 15h.";
     const letra = $("tamanho");
     const fralda = $("fralda");
     mostrar("etapa-sim", focar);
