@@ -8,7 +8,7 @@ const CONFIG = {
 
   // Endereço da festa. Se ficar vazio, o site não mostra essa linha.
   // Exemplo: "Rua das Flores, 123, Centro"
-  LOCAL: "Rua Henrique Furtado Portugal, 95, Salão de Festas",
+  LOCAL: "Rua Henrique Furtado Portugal, 95, Buritis, Salão de Festas",
 
   // Link do Google Maps (opcional). Deixa o endereço clicável.
   LINK_MAPA: "https://maps.app.goo.gl/THKJqNNjbzmtNDtJ9",
